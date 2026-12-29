@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+# The HTML includes noindex. Do not block crawlers from reading that directive.
